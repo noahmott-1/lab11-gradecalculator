@@ -4,8 +4,6 @@ with open("data/students.txt", "r") as file:
     students=file.readlines()
 with open("data/assignments.txt", "r") as file:
     assignments=file.readlines()
-with open("data/submissions", "r") as file:
-    submissions=file.readlines()
 
 print("1. Student grade")
 print("2. Assignment statistics")

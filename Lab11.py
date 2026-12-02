@@ -35,3 +35,6 @@ elif choice=="3":
         plt.show()
     else:
         print("Assignment not found.")
+
+if __name__=="__main__":
+    main()
